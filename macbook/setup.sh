@@ -39,6 +39,7 @@ typeset -A PKG_TYPE=(
   [visual-studio-code]=cask                   [microsoft-office]=cask
   [localsend]=cask          [dbeaver-community]=cask  [trezor-suite]=cask
   [keepassxc]=cask          [balenaetcher]=cask       [sublime-text]=cask
+  [raspberry-pi-imager]=cask  [vorssaint]=cask
   [nvm]=special         [git-config]=special  [gh-auth]=special
   [obsidian]=special
 )
@@ -52,6 +53,7 @@ typeset -A PKG_DESC=(
   [localsend]="LAN file sharing"   [dbeaver-community]="DB GUI client"  [trezor-suite]="Trezor hardware wallet"
   [keepassxc]="password manager"  [balenaetcher]="USB/SD image flasher"
   [sublime-text]="text editor (subl CLI)"
+  [raspberry-pi-imager]="Raspberry Pi OS flasher"  [vorssaint]="menu bar keep-awake/monitor/mixer"
   [nvm]="Node version manager"     [git-config]="git user config"  [gh-auth]="GitHub auth setup"
   [obsidian]="markdown notes"
 )
