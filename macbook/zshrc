@@ -10,7 +10,7 @@
 CC_BIN="/opt/homebrew/bin/claude"
 
 # 1. Native Claude Code (default — Anthropic)
-alias claude='export ANTHROPIC_MODEL="sonnet"; \
+alias claude='export ANTHROPIC_MODEL="opus"; \
               unset ANTHROPIC_BASE_URL ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY; \
               "$CC_BIN"'
 
